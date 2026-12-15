@@ -59,3 +59,15 @@ Advanced Database Applications
 - Temporal databases
 - Multimedia databases
 - Deductive databases
+
+---
+
+Purpose
+
+The purpose of this repository is to document practical work, strengthen understanding of advanced database concepts, and maintain implementations and experiments completed throughout the course.
+
+---
+
+Course: Advanced Database Systems
+Faculty: Faculty of Engineering
+University: University of Peradeniya
