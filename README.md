@@ -6,7 +6,8 @@ Topics Covered
 
 The repository covers practical concepts related to advanced database systems, including:
 
-- Data Storage and Indexing Structures
+Data Storage and Indexing Structures
+
 - Storage and file structures
 - Indexed, hashed and signature files
 - B-trees and dense/sparse indexes
