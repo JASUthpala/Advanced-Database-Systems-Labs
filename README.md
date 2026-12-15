@@ -68,6 +68,6 @@ The purpose of this repository is to document practical work, strengthen underst
 
 ---
 
-Course: Advanced Database Systems
-Faculty: Faculty of Engineering
-University: University of Peradeniya
+- Course: Advanced Database Systems
+- Faculty: Faculty of Engineering
+- University: University of Peradeniya
